@@ -1,5 +1,7 @@
 # DOVE: Dynamics Observation and Vibration at the Edge
 UAV deployable sensor package for vibration-based structural health monitoring.
+<img align="right" src="media/DOVE-logo.png" alt="DOVE logo" width="200"/>
+
 
 <p align="center">
 <img src="media/DOVE-logo.png" alt="drawing" width="300"/>
