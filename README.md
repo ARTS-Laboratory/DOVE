@@ -2,7 +2,6 @@
 
 <h1>DOVE: Dynamics Observation and Vibration at the Edge<br><br></h1>
 
-# DOVE: Dynamics Observation and Vibration at the Edge
 UAV deployable sensor package for vibration-based structural health monitoring.
 
 
