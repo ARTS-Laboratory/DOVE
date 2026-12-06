@@ -5,14 +5,13 @@
 UAV deployable sensor package for vibration-based structural health monitoring.
 
 
-
-
 <p align="center">
-<a href="https://www.youtube.com/watch?v=qVO6xkV0LvI&ab_channel=ARTS-LabattheUniversityofSouthCarolina"><img src="media/UAV_under_bridge.png" alt="UAV deploying sensor under bridge" width="500"></a>  
+<img src="media/main_image.png" alt="drawing" width="800"/>
 </p>
 <p align="center">
-Figure 1: Video of UAV deploying a sensor package in the Rock Branch Creek at the University of South Carolina. UAV under manual control. Click the image to view the video on YouTube. 
+Main components of a the DOVE sensor package.
 </p>
+
 
 
 ## [System Design](System_design)
