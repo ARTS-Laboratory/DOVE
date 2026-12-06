@@ -6,7 +6,7 @@ UAV deployable sensor package for vibration-based structural health monitoring.
 
 
 <p align="center">
-<img src="media/main_image.png" alt="drawing" width="800"/>
+<img src="media/main_image.png" alt="drawing" width="500"/>
 </p>
 <p align="center">
 Main components of a the DOVE sensor package.
