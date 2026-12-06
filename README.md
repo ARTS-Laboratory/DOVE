@@ -3,12 +3,6 @@ UAV deployable sensor package for vibration-based structural health monitoring.
 <img align="right" src="media/DOVE-logo.png" alt="DOVE logo" width="200"/>
 
 
-<p align="center">
-<img src="media/DOVE-logo.png" alt="drawing" width="300"/>
-</p>
-<p align="center">
-</p>
-
 
 <p align="center">
 <a href="https://www.youtube.com/watch?v=qVO6xkV0LvI&ab_channel=ARTS-LabattheUniversityofSouthCarolina"><img src="media/UAV_under_bridge.png" alt="UAV deploying sensor under bridge" width="500"></a>  
