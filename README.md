@@ -1,4 +1,4 @@
-<img align="right" src="media/DOVE-logo.png" alt="DOVE logo" width="200"/>
+<img align="right" src="media/DOVE-logo.png" alt="DOVE logo" width="180"/>
 
 <h1>DOVE: Dynamics Observation and Vibration at the Edge<br><br></h1>
 
