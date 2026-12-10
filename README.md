@@ -1,14 +1,17 @@
-# DOVE: Dynamics Observation and Vibration at the Edge
+<img align="right" src="media/DOVE-logo.png" alt="DOVE logo" width="180"/>
+
+<h1>DOVE: Dynamics Observation and Vibration at the Edge<br><br></h1>
+
 UAV deployable sensor package for vibration-based structural health monitoring.
 
 
+<p align="center">
+<img src="media/main_image.png" alt="drawing" width="500"/>
+</p>
+<p align="center">
+Main components of a the DOVE sensor package.
+</p>
 
-<p align="center">
-<a href="https://www.youtube.com/watch?v=qVO6xkV0LvI&ab_channel=ARTS-LabattheUniversityofSouthCarolina"><img src="media/UAV_under_bridge.png" alt="UAV deploying sensor under bridge" width="500"></a>  
-</p>
-<p align="center">
-Figure 1: Video of UAV deploying a sensor package in the Rock Branch Creek at the University of South Carolina. UAV under manual control. Click the image to view the video on YouTube. 
-</p>
 
 
 ## [System Design](System_design)
