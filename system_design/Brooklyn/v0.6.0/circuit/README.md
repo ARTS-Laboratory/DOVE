@@ -1,2 +1,2 @@
-# Solar_vibration_sensor 
+# Circuit
 <br> Created using KiCad 9.0
